@@ -1,0 +1,63 @@
+/* Personal content styling; al-folio owns the page layout and theme toggle. */
+:root {
+  --global-theme-color: #176b79;
+  --global-hover-color: #125564;
+}
+html[data-theme="dark"] {
+  --global-theme-color: #76ccd6;
+  --global-hover-color: #a5e3e9;
+}
+.post { line-height: 1.7; }
+.post-header { margin-bottom: 1.6rem; }
+.post-title { letter-spacing: -0.035em; }
+.post .desc { font-size: 1rem; line-height: 1.65; color: var(--global-text-color-light); }
+.section-title { font-size: 1.65rem; font-weight: 400; margin: 2.5rem 0 1.2rem; padding-bottom: 0.55rem; border-bottom: 1px solid var(--global-divider-color); scroll-margin-top: 5rem; }
+.publications ol.bibliography { margin: 0; padding: 0; }
+.publications ol.bibliography li { margin-bottom: 1.8rem; }
+.publications ol.bibliography li .row { display: grid; grid-template-columns: 4.5rem minmax(0, 1fr); gap: 1.25rem; margin-left: 0; margin-right: 0; }
+.publications ol.bibliography li .abbr,
+.publications ol.bibliography li .col-sm-8 { width: 100%; max-width: 100%; padding: 0; }
+.publications ol.bibliography li .abbr { margin-top: 0.2rem; }
+.publications ol.bibliography li .abbr .badge { padding: 0.4rem 0.5rem; font-size: 0.85rem; color: #fff; }
+.publications ol.bibliography li .col-sm-10 { flex: 0 0 100%; max-width: 100%; padding: 0; }
+.publications .title { font-size: 1.05rem; line-height: 1.5; }
+.publications .author { font-size: 0.92rem; line-height: 1.65; margin-top: 0.25rem; }
+.publications .author em { font-style: normal; font-weight: 600; }
+.publications .periodical { font-size: 0.91rem; line-height: 1.6; }
+.publications .links { margin-top: 0.5rem; }
+.academic-entry { margin: 0 0 1.5rem; }
+.entry-heading { display: flex; justify-content: space-between; align-items: baseline; gap: 0.5rem 1.5rem; }
+.entry-heading h3 { margin: 0; font-size: 1rem; line-height: 1.6; font-weight: 600; }
+.entry-date { flex-shrink: 0; font-size: 0.86rem; color: var(--global-text-color-light); font-variant-numeric: tabular-nums; }
+.academic-entry p { margin: 0.2rem 0 0; font-size: 0.95rem; }
+.academic-entry .entry-role { color: var(--global-text-color-light); }
+.entry-link { display: inline-block; margin-top: 0.35rem; font-size: 0.9rem; }
+.post a:focus-visible { outline: 2px solid var(--global-theme-color); outline-offset: 4px; }
+@media (max-width: 600px) {
+  .post-title { font-size: 2.5rem; }
+  .entry-heading { flex-direction: column; gap: 0.1rem; }
+  .section-title { font-size: 1.45rem; margin-top: 2rem; }
+}
+
+.news-list { margin: 0; }
+.news-item { display: grid; grid-template-columns: 5.2rem minmax(0, 1fr); gap: 1rem; margin: 0.65rem 0; font-size: 0.92rem; }
+.news-item dt { font-weight: 400; color: var(--global-text-color-light); }
+.news-item dd, .news-item p { margin: 0; }
+@media (max-width: 600px) {
+  .news-item { grid-template-columns: 4.8rem minmax(0, 1fr); gap: 0.65rem; }
+}
+
+/* Compact contact links directly below the name. */
+.header-contacts { display: flex; flex-wrap: wrap; align-items: center; gap: 0.3rem 1.25rem; margin: 0.65rem 0 0; font-size: 0.92rem; }
+.header-contacts a { display: inline-flex; align-items: center; gap: 0.4rem; min-height: 28px; color: var(--global-text-color); white-space: nowrap; }
+.header-contacts a:hover { color: var(--global-theme-color); text-decoration: none; }
+.header-contacts i { font-size: 1.05rem; }
+.header-affiliation { display: block; }
+@media (max-width: 600px) {
+  .header-contacts { gap: 0.25rem 1rem; font-size: 0.88rem; }
+}
+
+@media (max-width: 600px) {
+  .publications ol.bibliography li .row { grid-template-columns: minmax(0, 1fr); gap: 0.6rem; }
+  .publications ol.bibliography li .abbr { width: 4.5rem; }
+}

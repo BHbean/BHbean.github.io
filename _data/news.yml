@@ -1,0 +1,6 @@
+- date: "2026-10-01"
+  text: "[DuetScale](https://rigollm.github.io/rigollm26/papers/rigollm26-85.pdf), our paper on scaling disaggregated LLM serving, was accepted to [RigoLLM ’26](https://rigollm.github.io/rigollm26/), an ATC ’26 workshop."
+- date: "2026-09-28"
+  text: "Our [characterization study of production-scale agent serving workloads](https://arxiv.org/abs/2609.34432) is available on arXiv."
+- date: "2026-09-27"
+  text: "[PackServe](https://arxiv.org/abs/2609.33224), our work on SLO-aware scheduling for agentic LLM serving, is available on arXiv."
