@@ -5,7 +5,7 @@ permalink: /
 subtitle: >-
   <span class="header-affiliation">Ph.D. Student in Computer Science, CUHK-Shenzhen</span>
   <span class="header-contacts" aria-label="Contact and profiles">
-    <a href="mailto:zhiyuantan1@link.cuhk.edu.cn" title="zhiyuantan1@link.cuhk.edu.cn"><i class="fa-solid fa-envelope" aria-hidden="true"></i> zhiyuantan1@link.cuhk.edu.cn</a>
+    <a href="mailto:zhiyuantan1@link.cuhk.edu.cn" title="zhiyuantan1@link.cuhk.edu.cn"><i class="fa-solid fa-envelope" aria-hidden="true"></i> Email</a>
     <a href="https://scholar.google.com/citations?user=ruD8_-4AAAAJ" title="Google Scholar"><i class="ai ai-google-scholar" aria-hidden="true"></i> Google Scholar</a>
     <a href="https://github.com/BHbean" title="GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i> GitHub</a>
     <a href="https://orcid.org/0009-0003-1830-9778" title="ORCID: 0009-0003-1830-9778"><i class="fa-brands fa-orcid" aria-hidden="true"></i> ORCID</a>
